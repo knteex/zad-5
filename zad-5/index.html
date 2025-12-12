@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>zadanie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="przycisk">przycisk</button>
+<div id="element_div">div</div>
+<span id="element_span">span</span>
+
+<div id="opis">tu będzie opis</div>
+
+<script>
+    function pokazID() {
+        document.getElementById("opis").innerHTML = "kliknąłeś: " + this.id;
+    }
+
+    document.getElementById("przycisk").onclick = pokazID;
+    document.getElementById("element_div").onclick = pokazID;
+    document.getElementById("element_span").onclick = pokazID;
+</script>
+
+</body>
+</html>
